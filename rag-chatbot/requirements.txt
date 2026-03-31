@@ -1,0 +1,12 @@
+langchain==0.2.16 
+langchain-community==0.2.16
+langchain-text-splitters
+streamlit
+faiss-cpu
+sentence-transformers
+transformers
+python-dotenv
+huggingface_hub==0.20.3
+pypdf 
+unstructured 
+python-docx
